@@ -1,0 +1,24 @@
+{
+  "strings": [
+    {
+      "name": "app_name",
+      "value": "World Clock"
+    },
+    {
+      "name": "local_time",
+      "value": "Local Time"
+    },
+    {
+      "name": "other_timezones",
+      "value": "Other Time Zones"
+    },
+    {
+      "name": "add_timezone",
+      "value": "+ Add Time Zone"
+    },
+    {
+      "name": "utc_label",
+      "value": "UTC"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "colors": [
+    {
+      "name": "primary_blue",
+      "value": "#007DFF"
+    },
+    {
+      "name": "background_light",
+      "value": "#f5f5f5"
+    },
+    {
+      "name": "border_color",
+      "value": "#e0e0e0"
+    },
+    {
+      "name": "text_primary",
+      "value": "#000000"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#808080"
+    },
+    {
+      "name": "divider_color",
+      "value": "#f0f0f0"
+    }
+  ]
+}

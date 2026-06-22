@@ -1,0 +1,33 @@
+# Compiled files
+*.o
+*.a
+*.so
+*.js
+*.bc
+
+# Project files
+.cxx
+build/
+.gradle/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# HarmonyOS specific
+node_modules/
+dist/
+.ohpm/
+
+# IDE
+.project
+.classpath
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db

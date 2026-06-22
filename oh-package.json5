@@ -1,0 +1,22 @@
+{
+  "name": "harmonyos-multitimezone-clock",
+  "version": "1.0.0",
+  "description": "A HarmonyOS NEXT application displaying current time in different time zones with ArkTS",
+  "main": "",
+  "types": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "repository": "",
+  "publishAs": "code-snippet",
+  "homePage": "https://github.com/zsnmfj-tech/HarmonyOS-MultiTimezone-Clock",
+  "bugs": {
+    "url": "https://github.com/zsnmfj-tech/HarmonyOS-MultiTimezone-Clock/issues"
+  },
+  "keywords": [
+    "harmonyos",
+    "arkts",
+    "clock",
+    "timezone",
+    "world-clock"
+  ]
+}
